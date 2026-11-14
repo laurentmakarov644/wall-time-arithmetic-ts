@@ -1,0 +1,17 @@
+{
+  "name": "wall-time-arithmetic-ts",
+  "version": "0.1.0",
+  "description": "Shifts a plain time of day by hours and minutes, wrapping around midnight.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
