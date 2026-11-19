@@ -27,3 +27,10 @@ The trade-off is that it cannot tell you anything about absolute instants. If yo
 ## Awkward edge
 
 `addMinutes` and `addHours` wrap modulo 24 hours, so `addMinutes('10:00', 1440)` returns `'10:00'`. If you need to distinguish "the next day at 10:00" from "today at 10:00", this library is not the right tool; it has no concept of days.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
